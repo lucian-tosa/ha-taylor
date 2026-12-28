@@ -1,1 +1,3 @@
 pytest-homeassistant-custom-component==0.13.366
+# Match the habluetooth pin of the Home Assistant version above; 10.x breaks its test fixtures.
+habluetooth==6.26.11
